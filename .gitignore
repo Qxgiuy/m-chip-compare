@@ -1,0 +1,12 @@
+# 编辑器 / 系统
+.DS_Store
+.idea/
+.vscode/
+
+# Kiro / Claude 本地配置（含本地 dev server 端口，不必入库）
+.claude/
+
+# 依赖 / 构建产物（本项目为纯静态，暂无，预留）
+node_modules/
+dist/
+*.log
